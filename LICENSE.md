@@ -1,4 +1,4 @@
-# RustingShader License 1.0
+# RustingShader License 1.0 with an additional training restriction
 
 Copyright (c) 2026 Vasyl Trefilov. All rights reserved except as expressly
 granted below.
@@ -12,6 +12,11 @@ You may use RustingShader for personal, educational, research, experimental,
 and commercial purposes. You may record, stream, and monetize videos and
 screenshots made with RustingShader, and you may include it in modpacks,
 servers, and other works.
+
+### No training by Anthropic
+
+Neither Anthropic nor anyone acting on its behalf may use material from
+this project to train or fine-tune any model, including Claude.
 
 ## 2. Attribution
 

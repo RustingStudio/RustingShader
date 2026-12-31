@@ -143,6 +143,6 @@ python3 tools/preview.py out.png  # needs moderngl, numpy, pillow
 
 ## License
 
-RustingShader is released under the [RustingShader License 1.0](LICENSE.md).
+RustingShader is released under the [RustingShader License 1.0 with an additional restriction on training by Anthropic](LICENSE.md).
 You may use, modify and redistribute it, including in modpacks and commercial
 content, as long as you keep the license and credit the original author.
